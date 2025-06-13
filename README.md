@@ -1,52 +1,68 @@
-<h1 align="center">Hi 👋, I'm Navnath Varade</h1>
-<h3 align="center">A passionate web developer from India</h3>
+<!-- ⚡ Dark Mode GitHub Profile for Navnath Varade - Overlap Fixed -->
 
-I'm passionate about web development and currently focused on mastering the MERN (MongoDB, Express.js, React, Node.js) stack. I love creating efficient and scalable web applications, and I'm always eager to learn and improve my skills.
-
-- 🌱 I’m currently learning **fullstack development with MERN, web technologies**
-
-- 📫 How to reach me **connectwith.navnath@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@varadenavnath" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@varadenavnath" height="30" width="40" /></a>
-<a href="https://instagram.com/_navnathvarade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_navnathvarade" height="30" width="40" /></a>
-<a href="mailto:connectwith.navnath@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" height="30" width="40" /></a>
+<!-- Animated Header (Clean + No Overlap) -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F2027,100:2C5364&text=Hi%2C%20I%27m%20Navnath&fontAlign=50&fontColor=FFFFFF&fontSize=40&animation=fadeIn" />
 </p>
 
-### 🔧 Languages and Tools
-<p align="left"> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-  </a> 
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a>
+<!-- Subheading and Typing Animation -->
+<p align="center">
+  <strong><i>💻 Full Stack Developer | MERN | AI Explorer | Open Source Contributor</i></strong>
 </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Apps+with+MERN;Exploring+Generative+AI+and+LangChain;Loves+Open+Source+and+Tech+Communities;Always+Learning+%26+Improving" />
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 💼 Full Stack Developer with expertise in **MERN Stack**
+- ⚡ Exploring **Generative AI**, **LangChain**, and **Cloud Technologies**
+- 🧠 Passionate about building scalable and efficient web apps
+- 💬 I enjoy mentoring, collaborating, and contributing to **open source**
+- 📬 Reach out to me: **navnathvarade09@gmail.com**
+
+---
+
+### 🚀 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,express,mongodb,tailwind,redux,java,cpp,py,mysql,postgres,firebase,git,github,vscode,vercel,figma,docker,linux&theme=dark" />
+</p>
+
+---
+
+### 🏆 Certifications
+
+- ✅ HTML5 & CSS3 – Udemy  
+- ✅ MongoDB Backend Dev Specialization – Udemy  
+- ✅ AI & Cybersecurity Fundamentals – IBM SkillBuild  
+- 🥉 3rd Place – DBMS Code-Athon 2023–24  
+
+---
 
 ### 🌐 Let's Connect
-Feel free to connect with me on social media or via email. I'm always open to discussing web development, new technologies, and potential collaborations.
+
+<p align="center">
+  <a href="mailto:navnathvarade09@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF4131?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/navnath-varade/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/realnavnath" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://instagram.com/realnavnath" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
+
+---
+
+### 💡 Core Skills
+
+`MERN Stack` • `REST APIs` • `JWT/Auth` • `MongoDB Aggregation` • `Responsive UI`  
+`Cloud Deployment` • `CI/CD Basics` • `Agile Workflow` • `Open Source Collaboration`
+
+---
+
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" />
+</p>
+
