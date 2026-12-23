@@ -86,21 +86,10 @@ Cloud Deployment · CI/CD · Version Control · Application Monitoring
 
 ---
 
-## 📌 Featured Work
+## Infrastructure shipped
 
 <p align="center">
-  <a href="https://github.com/NavnathVarade/enterprise-knowledge-support-copilot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NavnathVarade&repo=enterprise-knowledge-support-copilot&theme=tokyonight&hide_border=true"/>
-  </a>
-  <a href="https://github.com/NavnathVarade/rag-search-engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NavnathVarade&repo=rag-search-engine&theme=tokyonight&hide_border=true"/>
-  </a>
-  <a href="https://github.com/NavnathVarade/Distributed-Job-Processing-System">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NavnathVarade&repo=Distributed-Job-Processing-System&theme=tokyonight&hide_border=true"/>
-  </a>
-  <a href="https://github.com/NavnathVarade/PetNest">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NavnathVarade&repo=PetNest&theme=tokyonight&hide_border=true"/>
-  </a>
+  <img src="https://www.gitskins.com/api/section/projects?username=navnathvarade&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F139673767%3Fv%3D4" alt="navnathvarade projects visual" />
 </p>
 
 ---
