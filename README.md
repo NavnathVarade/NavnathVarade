@@ -96,22 +96,16 @@ Cloud Deployment · CI/CD · Version Control · Application Monitoring
 
 ## 🏆 Achievements
 
-- 🥉 3rd Place — DBMS Code-Athon 2023–24
-- HTML5 & CSS3 — Udemy
+- Solved 300+ Leetcode Problems
 - MongoDB Backend Development Specialization — Udemy
 - AI & Cybersecurity Fundamentals — IBM SkillsBuild
 
 ---
 
-## 📊 GitHub Analytics
+## Uptime in motion
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NavnathVarade&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NavnathVarade&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NavnathVarade&theme=tokyonight&hide_border=true" width="75%"/>
+  <img src="https://www.gitskins.com/api/section/heatmap?username=navnathvarade&theme=github-dark" alt="navnathvarade contribution activity" />
 </p>
 
 ---
